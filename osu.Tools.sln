@@ -20,6 +20,16 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CodeAnalysis", "CodeAnalysi
 		CodeAnalysis\osu.Tools.globalconfig = CodeAnalysis\osu.Tools.globalconfig
 	EndProjectSection
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "osu.Game.Rulesets.Catch", "..\osu\osu.Game.Rulesets.Catch\osu.Game.Rulesets.Catch.csproj", "{16B25451-595D-486A-A3D1-4BC78C769D5E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "osu.Game.Rulesets.Mania", "..\osu\osu.Game.Rulesets.Mania\osu.Game.Rulesets.Mania.csproj", "{A1794A4A-5F29-418F-9CB5-E4277A58D135}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "osu.Game.Rulesets.Osu", "..\osu\osu.Game.Rulesets.Osu\osu.Game.Rulesets.Osu.csproj", "{77BF69F2-C89C-425E-97FC-884F99B7EB91}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "osu.Game.Rulesets.Taiko", "..\osu\osu.Game.Rulesets.Taiko\osu.Game.Rulesets.Taiko.csproj", "{81A96F51-037A-487D-8692-C8FF1DD9A254}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "osu.Game", "..\osu\osu.Game\osu.Game.csproj", "{13383490-1E48-481B-819A-BC82B3688EA4}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -34,6 +44,26 @@ Global
 		{BB34B7BA-CB01-4F5F-9532-B070F3A2C52E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BB34B7BA-CB01-4F5F-9532-B070F3A2C52E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BB34B7BA-CB01-4F5F-9532-B070F3A2C52E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16B25451-595D-486A-A3D1-4BC78C769D5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16B25451-595D-486A-A3D1-4BC78C769D5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16B25451-595D-486A-A3D1-4BC78C769D5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16B25451-595D-486A-A3D1-4BC78C769D5E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1794A4A-5F29-418F-9CB5-E4277A58D135}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1794A4A-5F29-418F-9CB5-E4277A58D135}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1794A4A-5F29-418F-9CB5-E4277A58D135}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1794A4A-5F29-418F-9CB5-E4277A58D135}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77BF69F2-C89C-425E-97FC-884F99B7EB91}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77BF69F2-C89C-425E-97FC-884F99B7EB91}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77BF69F2-C89C-425E-97FC-884F99B7EB91}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77BF69F2-C89C-425E-97FC-884F99B7EB91}.Release|Any CPU.Build.0 = Release|Any CPU
+		{81A96F51-037A-487D-8692-C8FF1DD9A254}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81A96F51-037A-487D-8692-C8FF1DD9A254}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81A96F51-037A-487D-8692-C8FF1DD9A254}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81A96F51-037A-487D-8692-C8FF1DD9A254}.Release|Any CPU.Build.0 = Release|Any CPU
+		{13383490-1E48-481B-819A-BC82B3688EA4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13383490-1E48-481B-819A-BC82B3688EA4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{13383490-1E48-481B-819A-BC82B3688EA4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{13383490-1E48-481B-819A-BC82B3688EA4}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
