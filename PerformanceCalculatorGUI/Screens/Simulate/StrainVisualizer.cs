@@ -300,57 +300,59 @@ namespace PerformanceCalculatorGUI.Screens.Simulate
         {
             var difficultyObjects = (difficultyCalculator.Value as IExtendedDifficultyCalculator)!.GetDifficultyHitObjects();
 
-            var difficulties = skill.GetObjectDifficulties();
-
-            var skillStrainList = new List<Strain>();
-
-            for (int i = 0; i < difficulties.Count - 1; i++)
-            {
-                double strain = difficulties[i];
-                var difficultyObject = difficultyObjects[i];
-                var nextDifficultyObject = i < difficulties.Count - 1 ? difficultyObjects[i + 1] : null;
-
-                double startTime = difficultyObject.StartTime;
-                double endTime = difficultyObject.EndTime;
-
-                if (nextDifficultyObject != null)
-                {
-                    // cap length to object_length + strain_length to make map breaks display 0 difficulty instead of the last-object-before-break difficulty
-                    endTime = Math.Min(endTime + strain_length, nextDifficultyObject.StartTime);
-                }
-
-                skillStrainList.Add(new Strain
-                {
-                    Difficulty = strain,
-                    StartTime = startTime,
-                    EndTime = endTime
-                });
-
-                // add blank bars between objects to make the graph consistent timescale-wise
-                if (nextDifficultyObject != null && nextDifficultyObject.StartTime - endTime > 0)
-                {
-                    skillStrainList.Add(new Strain
-                    {
-                        Difficulty = 0,
-                        StartTime = endTime,
-                        EndTime = nextDifficultyObject.StartTime
-                    });
-                }
-
-                // add blank strain_length bar in the end to make the object difficulties graph consistent with strain-based graphs
-                if (nextDifficultyObject == null)
-                {
-                    skillStrainList.Add(new Strain
-                    {
-                        Difficulty = 0,
-                        StartTime = endTime,
-                        EndTime = endTime + strain_length
-                    });
-                }
-            }
-
-            return skillStrainList.ToArray();
+            //var difficulties = skill.GetObjectDifficulties();
+            return null;
         }
+
+        //     var skillStrainList = new List<Strain>();
+
+        //     for (int i = 0; i < difficulties.Count - 1; i++)
+        //     {
+        //         double strain = difficulties[i];
+        //         var difficultyObject = difficultyObjects[i];
+        //         var nextDifficultyObject = i < difficulties.Count - 1 ? difficultyObjects[i + 1] : null;
+
+        //         double startTime = difficultyObject.StartTime;
+        //         double endTime = difficultyObject.EndTime;
+
+        //         if (nextDifficultyObject != null)
+        //         {
+        //             // cap length to object_length + strain_length to make map breaks display 0 difficulty instead of the last-object-before-break difficulty
+        //             endTime = Math.Min(endTime + strain_length, nextDifficultyObject.StartTime);
+        //         }
+
+        //         skillStrainList.Add(new Strain
+        //         {
+        //             Difficulty = strain,
+        //             StartTime = startTime,
+        //             EndTime = endTime
+        //         });
+
+        //         // add blank bars between objects to make the graph consistent timescale-wise
+        //         if (nextDifficultyObject != null && nextDifficultyObject.StartTime - endTime > 0)
+        //         {
+        //             skillStrainList.Add(new Strain
+        //             {
+        //                 Difficulty = 0,
+        //                 StartTime = endTime,
+        //                 EndTime = nextDifficultyObject.StartTime
+        //             });
+        //         }
+
+        //         // add blank strain_length bar in the end to make the object difficulties graph consistent with strain-based graphs
+        //         if (nextDifficultyObject == null)
+        //         {
+        //             skillStrainList.Add(new Strain
+        //             {
+        //                 Difficulty = 0,
+        //                 StartTime = endTime,
+        //                 EndTime = endTime + strain_length
+        //             });
+        //         }
+        //     }
+
+        //     return skillStrainList.ToArray();
+        // }
     }
 
     public partial class StrainBarGraph : FillFlowContainer<Bar>

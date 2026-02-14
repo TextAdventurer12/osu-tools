@@ -398,14 +398,14 @@ namespace PerformanceCalculatorGUI.Components
 
         private static int getStatisticsWidth(Ruleset ruleset)
         {
-            var rulesetHitResults = ruleset.GetHitResults().Where(x => x.result.IsBasic()).ToArray();
+            var rulesetHitResults = ruleset.GetHitResultsForDisplay().Where(x => x.result.IsBasic()).ToArray();
 
             return Math.Max(80, rulesetHitResults.Length * 15 + 50); // 50px are reserved for the combo
         }
 
         private static string formatStatistics(Dictionary<HitResult, int> statistics, Ruleset ruleset)
         {
-            var rulesetHitResults = ruleset.GetHitResults().Where(x => x.result.IsBasic()).ToArray();
+            var rulesetHitResults = ruleset.GetHitResultsForDisplay().Where(x => x.result.IsBasic()).ToArray();
 
             var statisticsBuilder = new StringBuilder();
 
